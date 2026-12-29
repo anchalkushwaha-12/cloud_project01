@@ -1,5 +1,6 @@
 import crypto from "node:crypto";
 import fs from "node:fs/promises";
+import os from "node:os";
 import path from "node:path";
 import { Pool } from "pg";
 import { estimateWorkload } from "./cloudwise-engine";
@@ -11,7 +12,9 @@ declare global {
   var __cloudwisePool: Pool | undefined;
 }
 
-const LOCAL_STORE_PATH = path.join(process.cwd(), ".data", "scenarios.json");
+const LOCAL_STORE_PATH = process.env.VERCEL
+  ? path.join(os.tmpdir(), "cloudwise-scenarios.json")
+  : path.join(process.cwd(), ".data", "scenarios.json");
 
 function getPool(): Pool | null {
   const connectionString = process.env.DATABASE_URL?.trim();
