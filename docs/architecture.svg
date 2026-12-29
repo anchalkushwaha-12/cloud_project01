@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 660" width="1100" height="660" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <rect width="1100" height="660" fill="#f8fafc" />
+  <rect x="24" y="20" width="1052" height="74" rx="12" fill="#0f172a" />
+  <text x="48" y="52" fill="#ffffff" font-size="22" font-weight="700">CloudWise — Cloud Architecture Diagram (Problem 2 · 25VA302)</text>
+  <text x="48" y="76" fill="#cbd5e1" font-size="13">Anchal Kushwah · Roll No: 2500320100191 · Section: CSE 12 · Zero-Cost Serverless Deployment</text>
+
+  <!-- Client Box -->
+  <rect x="44" y="135" width="210" height="190" rx="12" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5" />
+  <rect x="44" y="135" width="210" height="34" rx="10" fill="#1d4ed8" />
+  <text x="149" y="157" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">1. User &amp; Evaluator Browser</text>
+  <text x="60" y="192" fill="#0f172a" font-size="12" font-weight="600">• Interactive Workload Form</text>
+  <text x="60" y="214" fill="#0f172a" font-size="12" font-weight="600">• SVG Elasticity &amp; Break-Even</text>
+  <text x="60" y="236" fill="#0f172a" font-size="12" font-weight="600">• Side-by-Side /compare</text>
+  <text x="60" y="258" fill="#0f172a" font-size="12" font-weight="600">• Client-Side PDF Export</text>
+  <text x="60" y="296" fill="#475569" font-size="11">HTTPS (TLS) · Browser Client</text>
+
+  <!-- Vercel PaaS Box -->
+  <rect x="315" y="120" width="445" height="370" rx="14" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2.5" />
+  <rect x="315" y="120" width="445" height="38" rx="12" fill="#1e40af" />
+  <text x="537" y="144" fill="#ffffff" font-size="14" font-weight="700" text-anchor="middle">2. Vercel Hobby (PaaS / Edge CDN + Serverless Functions)</text>
+
+  <!-- Next.js UI -->
+  <rect x="340" y="176" width="395" height="82" rx="10" fill="#ffffff" stroke="#60a5fa" stroke-width="1.8" />
+  <text x="358" y="199" fill="#1e3a8a" font-size="13" font-weight="700">Frontend Layer · Next.js 15 App Router (PaaS)</text>
+  <text x="358" y="220" fill="#334155" font-size="12">Routes: /  |  /scenario/[id]  |  /compare  |  /how-we-decide</text>
+  <text x="358" y="241" fill="#475569" font-size="11">Stateless SSR + React UI · Scales automatically on Vercel Edge</text>
+
+  <!-- Serverless API -->
+  <rect x="340" y="276" width="395" height="122" rx="10" fill="#ffffff" stroke="#0f766e" stroke-width="1.8" />
+  <text x="358" y="299" fill="#0f766e" font-size="13" font-weight="700">Backend API Layer · Stateless Serverless Handlers (PaaS/FaaS)</text>
+  <text x="358" y="321" fill="#0f172a" font-size="12">• GET /health → { roll_no, problem: 2, commit }</text>
+  <text x="358" y="341" fill="#0f172a" font-size="12">• POST /api/estimate → Advisor Engine + Rate Card + 24h Sim</text>
+  <text x="358" y="361" fill="#0f172a" font-size="12">• GET / POST /api/scenarios &amp; GET /api/scenarios/[id]</text>
+  <text x="358" y="381" fill="#0f172a" font-size="12">• POST /api/ai-parse → Optional Card-Free NLP Workload Parser</text>
+
+  <!-- Single Config Box -->
+  <rect x="340" y="414" width="395" height="58" rx="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.8" />
+  <text x="358" y="437" fill="#92400e" font-size="12.5" font-weight="700">Single Config File: src/config/cloudwise.config.ts</text>
+  <text x="358" y="457" fill="#78350f" font-size="11.5">70% target util · Min 1 instance · 1h scale-up delay · ABES Rate Card</text>
+
+  <!-- Database Layer -->
+  <rect x="830" y="135" width="228" height="185" rx="12" fill="#ffffff" stroke="#0f766e" stroke-width="2.5" />
+  <rect x="830" y="135" width="228" height="34" rx="10" fill="#0f766e" />
+  <text x="944" y="157" fill="#ffffff" font-size="13" font-weight="700" text-anchor="middle">3. Neon / Supabase (DBaaS)</text>
+  <text x="846" y="192" fill="#0f172a" font-size="12" font-weight="600">Managed PostgreSQL (Free Tier)</text>
+  <text x="846" y="216" fill="#334155" font-size="11.5">Table: scenarios</text>
+  <text x="846" y="236" fill="#334155" font-size="11.5">• id, name, created_at</text>
+  <text x="846" y="256" fill="#334155" font-size="11.5">• input_json, estimate_json</text>
+  <text x="846" y="294" fill="#475569" font-size="11">TLS Pooled DATABASE_URL</text>
+
+  <!-- Optional AI Inference -->
+  <rect x="830" y="346" width="228" height="126" rx="12" fill="#ffffff" stroke="#7c3aed" stroke-width="2" />
+  <rect x="830" y="346" width="228" height="32" rx="10" fill="#6d28d9" />
+  <text x="944" y="367" fill="#ffffff" font-size="12.5" font-weight="700" text-anchor="middle">4. Optional AI Bonus (SaaS)</text>
+  <text x="846" y="398" fill="#0f172a" font-size="11.5" font-weight="600">Hugging Face Free Inference</text>
+  <text x="846" y="420" fill="#334155" font-size="11">+ Built-in Local NLP Fallback</text>
+  <text x="846" y="444" fill="#475569" font-size="11">Env: HUGGINGFACE_API_KEY</text>
+
+  <!-- GitHub SaaS -->
+  <rect x="44" y="525" width="1014" height="102" rx="12" fill="#ffffff" stroke="#334155" stroke-width="2" />
+  <text x="68" y="556" fill="#0f172a" font-size="14" font-weight="700">5. Source Control, CI/CD &amp; Object Storage Policy</text>
+  <text x="68" y="581" fill="#334155" font-size="12.5">• GitHub Public Repository (SaaS): Student commits trigger Vercel build pipeline &amp; inject VERCEL_GIT_COMMIT_SHA into /health.</text>
+  <text x="68" y="604" fill="#334155" font-size="12.5">• Object Storage: Not needed for Problem 2 (JSON persisted in Postgres; PDF reports synthesized client-side via jsPDF).</text>
+
+  <!-- Arrows -->
+  <line x1="254" y1="218" x2="315" y2="218" stroke="#1d4ed8" stroke-width="2.5" />
+  <polygon points="315,218 305,212 305,224" fill="#1d4ed8" />
+  <line x1="760" y1="228" x2="830" y2="228" stroke="#0f766e" stroke-width="2.5" />
+  <polygon points="830,228 820,222 820,234" fill="#0f766e" />
+  <line x1="735" y1="368" x2="830" y2="405" stroke="#6d28d9" stroke-width="2" stroke-dasharray="5 4" />
+  <polygon points="830,405 819,406 823,396" fill="#6d28d9" />
+  <line x1="537" y1="525" x2="537" y2="490" stroke="#334155" stroke-width="2.2" />
+  <polygon points="537,490 531,500 543,500" fill="#334155" />
+</svg>
