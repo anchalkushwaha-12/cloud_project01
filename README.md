@@ -157,7 +157,7 @@ Variable names only (never commit real secrets):
 - **Health Endpoint URL:** https://cloudproject0101.vercel.app/health
 - **Public GitHub Repository:** https://github.com/anchalkushwaha-12/cloud_project01
 - **Architecture Diagram:** [`docs/architecture.png`](docs/architecture.png)
-- **Demo Video (2–3 min):** `<add unlisted YouTube or Google Drive link>`
+- **Demo Video (2–3 min):** [`demo/cloudwise_demo.mp4`](demo/cloudwise_demo.mp4) ([Scene guide](demo/DEMO_SCRIPT.md) — `2m 20s` narrated walkthrough)
 
 ---
 
