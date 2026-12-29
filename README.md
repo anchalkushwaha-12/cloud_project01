@@ -155,7 +155,7 @@ Variable names only (never commit real secrets):
 
 - **Live Frontend URL:** `<add Vercel URL after deploying>`
 - **Health Endpoint URL:** `<add Vercel URL>/health`
-- **Public GitHub Repository:** `<add your GitHub repo URL>`
+- **Public GitHub Repository:** https://github.com/anchalkushwaha-12/cloud-project
 - **Architecture Diagram:** [`docs/architecture.png`](docs/architecture.png)
 - **Demo Video (2–3 min):** `<add unlisted YouTube or Google Drive link>`
 
